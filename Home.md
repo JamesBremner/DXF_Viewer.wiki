@@ -1,8 +1,8 @@
-A windows desktop application coded in C++17 using either the wxWidgets or nana GUI libraries.
+A windows desktop application coded in C++17 using the Windex Windows API wrapper.
 
-The code is standard C++17 and both GUI frameworks are cross-platform, so this should build on other platforms.  Contributions are invited for IDE project or make files that build on other platforms.
+Build using the VSCODE project files in folder /.vscode.
 
-Code::Blocks project files are provided in the /build/codeblocks folder.
+Codeblocks projects are available in folder /codeblocks for building using wxWidgets, Nana, and Windex.  Warning, they have not been updated or tested in years.
 
 Some sample DXF files are provided in the /dxf folder
 
